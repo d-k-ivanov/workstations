@@ -1,0 +1,9 @@
+---
+- hosts: localhost
+  become: true
+  roles:
+    # Base
+    - { role: packages,         tags: ['packages']                          }
+    - { role: system,           tags: ['system']                            }
+
+  vars:
